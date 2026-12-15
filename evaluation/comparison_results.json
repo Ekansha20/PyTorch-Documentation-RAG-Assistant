@@ -1,0 +1,355 @@
+{
+  "metric": "Top-3 source accuracy: expected source appears among the three retrieved chunks.",
+  "summary": {
+    "baseline": {
+      "correct": 7,
+      "total": 8,
+      "top_3_accuracy_percent": 87.5
+    },
+    "query_rewriting": {
+      "correct": 7,
+      "total": 8,
+      "top_3_accuracy_percent": 87.5
+    },
+    "reranking": {
+      "correct": 7,
+      "total": 8,
+      "top_3_accuracy_percent": 87.5
+    },
+    "combined": {
+      "correct": 8,
+      "total": 8,
+      "top_3_accuracy_percent": 100.0
+    }
+  },
+  "details": [
+    {
+      "question": "What is autograd and how does it work?",
+      "expected_sources": [
+        "autograd.txt"
+      ],
+      "rewritten_query": "PyTorch autograd system explanation",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "How does PyTorch calculate gradients?",
+      "expected_sources": [
+        "autograd.txt"
+      ],
+      "rewritten_query": "PyTorch autograd gradient calculation",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "What is a Dataset in PyTorch?",
+      "expected_sources": [
+        "data.txt"
+      ],
+      "rewritten_query": "PyTorch dataset definition and usage",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "What is a DataLoader used for?",
+      "expected_sources": [
+        "data.txt"
+      ],
+      "rewritten_query": "PyTorch DataLoader purpose",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "data.txt",
+            "data.txt",
+            "data.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "What is an optimizer in PyTorch?",
+      "expected_sources": [
+        "optim.txt"
+      ],
+      "rewritten_query": "PyTorch optimizer definition",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "How does an optimizer update model parameters?",
+      "expected_sources": [
+        "optim.txt"
+      ],
+      "rewritten_query": "PyTorch optimizer update mechanism",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "optim.txt",
+            "optim.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "What is a neural network module in PyTorch?",
+      "expected_sources": [
+        "nn.txt"
+      ],
+      "rewritten_query": "PyTorch neural network module definition",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "nn.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "nn.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "nn.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": true
+        },
+        "combined": {
+          "retrieved_sources": [
+            "nn.txt",
+            "autograd.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    },
+    {
+      "question": "How are neural network layers defined in PyTorch?",
+      "expected_sources": [
+        "nn.txt"
+      ],
+      "rewritten_query": "PyTorch neural network layer definition",
+      "methods": {
+        "baseline": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": false
+        },
+        "query_rewriting": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "autograd.txt"
+          ],
+          "top_3_pass": false
+        },
+        "reranking": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "optim.txt"
+          ],
+          "top_3_pass": false
+        },
+        "combined": {
+          "retrieved_sources": [
+            "autograd.txt",
+            "autograd.txt",
+            "nn.txt"
+          ],
+          "top_3_pass": true
+        }
+      }
+    }
+  ]
+}

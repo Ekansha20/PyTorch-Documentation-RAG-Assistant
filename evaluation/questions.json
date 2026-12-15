@@ -1,0 +1,34 @@
+[
+    {
+        "question": "What is autograd and how does it work?",
+        "expected_source": "autograd.txt"
+    },
+    {
+        "question": "How does PyTorch calculate gradients?",
+        "expected_source": "autograd.txt"
+    },
+    {
+        "question": "What is a Dataset in PyTorch?",
+        "expected_source": "data.txt"
+    },
+    {
+        "question": "What is a DataLoader used for?",
+        "expected_source": "data.txt"
+    },
+    {
+        "question": "What is an optimizer in PyTorch?",
+        "expected_source": "optim.txt"
+    },
+    {
+        "question": "How does an optimizer update model parameters?",
+        "expected_source": "optim.txt"
+    },
+    {
+        "question": "What is a neural network module in PyTorch?",
+        "expected_source": "nn.txt"
+    },
+    {
+        "question": "How are neural network layers defined in PyTorch?",
+        "expected_source": "nn.txt"
+    }
+]
